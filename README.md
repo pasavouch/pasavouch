@@ -13,10 +13,10 @@ Download the latest stable version of the Pasavouch Android app.
 | Information | Details |
 | --- | --- |
 | Application Name | Pasavouch |
-| Platform | Android only |
+| Platform | Android |
 | Package Name | com.pasavouch.android |
-| Minimum Android Version | Android 7.0 (Nougat) |
-| Developer | Pasavouch |
+| Minimum OS | Android 7.0 (Nougat) |
+| Target SDK | Android 16 (API 36) |
 
 ## Installation
 
