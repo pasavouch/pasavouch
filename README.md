@@ -1,50 +1,44 @@
-# Pasavouch Android App
+# Pasavouch APK
 
-Welcome to the official Android APK distribution repository of Pasavouch.
-
-This repository provides official application releases, software updates, and release notes for the Pasavouch Android app.
+This repository provides official APK releases, application updates, and release notes for the Pasavouch Android app.
 
 ## Download
 
 Download the latest stable version of the Pasavouch Android app.
 
-[![Download APK](https://img.shields.io/badge/Download-APK-004364?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pasavouch/pasavouch-apk/releases/latest)
+[![Download APK](https://img.shields.io/badge/Download-APK-004364?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pasavouch/pasavouch/releases/download/v4.2.0/com-pasavouch-android-v4.2.0.apk)
 
 ## Application Information
 
 | Information | Details |
 | --- | --- |
 | Application Name | Pasavouch |
-| Platform | Android |
+| Platform | Android only |
 | Package Name | com.pasavouch.android |
 | Minimum Android Version | Android 7.0 (Nougat) |
 | Developer | Pasavouch |
-| Distribution | Official APK Release |
 
 ## Installation
 
-1. Visit the latest release page.
-2. Download the APK file from the Assets section.
-3. Open the downloaded APK on your Android device.
-4. Allow installation from the download source if prompted.
-5. Follow the on-screen installation instructions.
+1. Tap the Download APK button.
+2. Open the downloaded APK file.
+3. Allow installation from the download source if prompted.
+4. Follow the on-screen installation instructions.
 
 ## Releases and Updates
 
-All published application versions, release notes, improvements, and bug fixes are available on the GitHub Releases page.
+Regularly check the Releases section and keep your Pasavouch App up to date.
 
-[View Release History](https://github.com/pasavouch/pasavouch-apk/releases)
+[View Release History](https://github.com/pasavouch/pasavouch/releases)
 
 ## Security and Authenticity
 
-For your security, download the Pasavouch Android app only from official distribution channels.
-
-SHA-256 checksums are available alongside the APK files on the GitHub Releases page for file integrity verification.
+Download the Pasavouch App only from official distribution channels. Verify file integrity using the SHA-256 checksum.
 
 ## Official Links
 
 - Website: [pasavouch.com](https://pasavouch.com)
-- Facebook: [Pasavouch](https://www.facebook.com/pasavouchph)
+- Facebook: [facebook.com/pasavouch](https://www.facebook.com/pasavouch)
 - Email: [support@pasavouch.com](mailto:support@pasavouch.com)
 
 ---
